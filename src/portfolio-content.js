@@ -243,6 +243,17 @@ export const projects = [
     description: "DocuChat extracts text from uploaded PDFs, finds supporting passages with SQLite FTS5 or optional embeddings, and returns answers with page citations. Original PDF bytes are discarded after extraction; the single-user MVP is intended to run locally.",
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/docuchat",
   },
+  {
+    title: "MiniDB",
+    summary: "A compact SQL learning engine with persistent snapshots, sorted indexes, and rollbackable transactions.",
+    art: "art-orbit",
+    artLabel: "OPEN SOURCE · GITHUB",
+    year: "2026",
+    role: "Database design & development",
+    stack: "Python · SQL parser · bisect indexes · JSON storage",
+    description: "MiniDB implements a documented SQL subset with typed tables, constraints, filtered queries, equality and range indexes, EXPLAIN output, and explicit BEGIN/COMMIT/ROLLBACK transactions. It is a single-process educational engine with a Python API and CLI.",
+    sourceUrl: "https://github.com/dragonfighter20091234-rgb/minidb",
+  },
 ];
 
 export const technologies = [
