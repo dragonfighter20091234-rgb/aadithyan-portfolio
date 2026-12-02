@@ -62,7 +62,6 @@ if (!prefersReducedMotion) {
 if (prefersReducedMotion) {
   document.body.classList.add("has-started");
   loader.remove();
-  startScreen.remove();
 } else {
   [
     document.querySelector(".topbar"),
@@ -674,3 +673,4 @@ document.addEventListener("keydown", (event) => {
   menuButton.setAttribute("aria-label", translations[currentLanguage].menuOpen);
   menuButton.focus();
 });
+
