@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A0E1A" />
+    <meta
+      name="description"
+      content="Aadithyan is a creative developer building thoughtful digital experiences, products, and interactive websites."
+    />
+    <meta property="og:title" content="Aadithyan — Creative Developer" />
+    <meta
+      property="og:description"
+      content="Thoughtful digital experiences, built with curiosity."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Aadithyan — Creative Developer</title>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" id="top">
+        <a class="wordmark" href="#home" aria-label="Aadithyan, home"
+          >AADITHYAN<span class="wordmark-dot">.</span></a
+        >
+        <nav class="main-nav" aria-label="Main navigation">
+          <a
+            href="#home"
+            class="nav-link is-active"
+            data-nav="home"
+            data-i18n="navHome"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="nav-link"
+            data-nav="about"
+            data-i18n="navAbout"
+            >About</a
+          >
+          <a
+            href="#services"
+            class="nav-link"
+            data-nav="services"
+            data-i18n="navServices"
+            >Services</a
+          >
+          <a
+            href="#projects"
+            class="nav-link"
+            data-nav="projects"
+            data-i18n="navProjects"
+            >Projects</a
+          >
+          <a
+            href="#contact"
+            class="nav-link"
+            data-nav="contact"
+            data-i18n="navContact"
+            >Contact</a
+          >
+        </nav>
+        <div class="topbar-actions">
+          <label class="language-control"
+            ><span class="sr-only">Choose language</span
+            ><select id="language-select" aria-label="Choose language">
+              <option value="en">EN</option>
+              <option value="ml">മലയാളം</option>
+              <option value="es">ES</option>
+              <option value="hi">हिन्दी</option>
+              <option value="fr">FR</option>
+            </select></label
+          >
+          <a class="hire-link" href="#contact"
+            ><span data-i18n="hireMe">Hire me</span>
+            <span aria-hidden="true">↗</span></a
+          >
+          <button
+            class="menu-toggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section
+          class="hero section"
+          id="home"
+          data-section="home"
+          aria-labelledby="hero-title"
+        >
+          <div class="hero-scene" aria-hidden="true">
+            <div class="scene-fallback"></div>
+            <canvas id="hero-canvas"></canvas>
+          </div>
+          <div class="hero-content">
+            <div class="availability">
+              <span class="availability-pulse"></span
+              ><span data-i18n="availability"
+                >Open to freelance and full-time roles</span
+              >
+            </div>
+            <p class="eyebrow hero-kicker" data-i18n="heroKicker">
+              Independent creative developer · India
+            </p>
+            <h1 id="hero-title" class="hero-title" aria-label="Aadithyan">
+              <span class="title-line">AADITHYAN</span>
+            </h1>
+            <div class="hero-bottom">
+              <p class="hero-role" data-i18n="heroRole">
+                I shape ideas into useful, unexpected digital experiences.
+              </p>
+              <a
+                class="circle-link"
+                href="#about"
+                aria-label="Explore the portfolio"
+                ><span>↓</span></a
+              >
+              <a class="hero-cta" href="#contact"
+                ><span data-i18n="workTogether">Let’s work together</span
+                ><span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+          <span class="hero-index mono">PORTFOLIO / 2026</span>
+          <span class="hero-coordinate mono">09° 16′ N&nbsp; 76° 47′ E</span>
+        </section>
+
+        <section
+          class="about section pad-section"
+          id="about"
+          data-section="about"
+          aria-labelledby="about-title"
+        >
+          <div class="section-head">
+            <span class="section-number mono">/01</span>
+            <h2 id="about-title" class="section-title" data-i18n="aboutTitle">
+              A little about me
+            </h2>
+            <span class="section-aside mono" data-i18n="aboutAside"
+              >THE PERSON BEHIND THE PIXELS</span
+            >
+          </div>
+          <div class="about-layout">
+            <p class="about-copy reveal-copy" data-i18n="aboutCopy">
+              I’m Aadithyan, a developer who enjoys the space where thoughtful
+              engineering meets expressive design. I make digital products feel
+              clear, curious, and a little more human — from the first sketch to
+              the final interaction.
+            </p>
+            <div class="about-side">
+              <p class="side-label mono" data-i18n="educationLabel">
+                EDUCATION · PLACEHOLDER
+              </p>
+              <p data-i18n="educationText">
+                Add your degree, institution, and graduation year here.
+              </p>
+              <p class="side-label mono" data-i18n="skillsLabel">CORE SKILLS</p>
+              <p data-i18n="skillsText">
+                Creative coding · Product thinking · Full-stack development ·
+                Interaction design
+              </p>
+              <a
+                class="text-link"
+                href="%BASE_URL%assets/aadithyan-cv-placeholder.txt"
+                download
+                ><span data-i18n="downloadCv">Download CV</span
+                ><span aria-hidden="true">↓</span></a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="services section pad-section"
+          id="services"
+          data-section="services"
+          aria-labelledby="services-title"
+        >
+          <div class="section-head">
+            <span class="section-number mono">/02</span>
+            <h2
+              id="services-title"
+              class="section-title"
+              data-i18n="servicesTitle"
+            >
+              What I can do
+            </h2>
+            <span class="section-aside mono" data-i18n="servicesAside"
+              >BUILT AROUND YOUR NEEDS</span
+            >
+          </div>
+          <div class="service-list" id="service-list"></div>
+        </section>
+
+        <section
+          class="projects section"
+          id="projects"
+          data-section="projects"
+          aria-labelledby="projects-title"
+        >
+          <div class="section-head pad-section">
+            <span class="section-number mono">/03</span>
+            <h2
+              id="projects-title"
+              class="section-title"
+              data-i18n="projectsTitle"
+            >
+              Selected projects
+            </h2>
+            <span class="section-aside mono" data-i18n="projectsAside"
+              >A FEW THINGS MADE WITH INTENT</span
+            >
+          </div>
+          <div class="project-list" id="project-list"></div>
+        </section>
+
+        <section
+          class="skills-section section pad-section"
+          id="skills"
+          data-section="skills"
+          aria-labelledby="skills-title"
+        >
+          <div class="section-head">
+            <span class="section-number mono">/04</span>
+            <h2 id="skills-title" class="section-title" data-i18n="skillsTitle">
+              Tools of the trade
+            </h2>
+            <span class="section-aside mono" data-i18n="skillsAside"
+              >PLACEHOLDER TOOLKIT</span
+            >
+          </div>
+          <div class="marquee" aria-label="Technologies">
+            <div class="marquee-track" id="marquee-track"></div>
+          </div>
+        </section>
+
+        <section
+          class="contact section pad-section"
+          id="contact"
+          data-section="contact"
+          aria-labelledby="contact-title"
+        >
+          <div class="section-head">
+            <span class="section-number mono">/05</span>
+            <h2
+              id="contact-title"
+              class="section-title"
+              data-i18n="contactTitle"
+            >
+              Have a good one?
+            </h2>
+            <span class="section-aside mono" data-i18n="contactAside"
+              >LET’S MAKE IT REAL</span
+            >
+          </div>
+          <div class="contact-grid">
+            <div class="contact-intro">
+              <p data-i18n="contactIntro">
+                Have a project in mind, a role to fill, or an idea you can’t
+                stop thinking about? I’d love to hear about it.
+              </p>
+              <a href="mailto:hello@example.com" class="contact-email"
+                >hello@example.com <span>↗</span></a
+              >
+              <div class="social-links">
+                <a
+                  href="https://github.com/yourusername"
+                  target="_blank"
+                  rel="noreferrer"
+                  >GitHub ↗</a
+                ><a
+                  href="https://linkedin.com/in/yourusername"
+                  target="_blank"
+                  rel="noreferrer"
+                  >LinkedIn ↗</a
+                >
+              </div>
+            </div>
+            <form
+              class="contact-form"
+              id="contact-form"
+              action="https://formspree.io/f/REPLACE_ME"
+              method="POST"
+              novalidate
+            >
+              <label for="name" data-i18n="nameLabel">Your name</label
+              ><input
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                minlength="2"
+                aria-describedby="name-error"
+              /><span class="field-error" id="name-error"></span>
+              <label for="email" data-i18n="emailLabel">Email address</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                aria-describedby="email-error"
+              /><span class="field-error" id="email-error"></span>
+              <label for="message" data-i18n="messageLabel"
+                >A little about your project</label
+              ><textarea
+                id="message"
+                name="message"
+                rows="3"
+                required
+                minlength="10"
+                aria-describedby="message-error"
+              ></textarea
+              ><span class="field-error" id="message-error"></span>
+              <div class="form-footer">
+                <p
+                  class="form-status"
+                  id="form-status"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+                <button class="button button-primary" type="submit">
+                  <span data-i18n="sendMessage">Send message</span
+                  ><span aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="final-availability">
+            <span class="availability-pulse"></span
+            ><span data-i18n="availability"
+              >Open to freelance and full-time roles</span
+            ><a href="mailto:hello@example.com"
+              ><span data-i18n="sayHello">Say hello</span> ↗</a
+            >
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="wordmark" href="#home"
+          >AADITHYAN<span class="wordmark-dot">.</span></a
+        ><span class="footer-copy" data-i18n="copyright">© 2026 Aadithyan</span
+        ><a class="back-top" href="#top" data-i18n="backTop">Back to top ↑</a>
+      </footer>
+      <button
+        class="sound-toggle"
+        id="sound-toggle"
+        type="button"
+        aria-pressed="false"
+        aria-label="Sound off"
+      >
+        ♫ <span data-i18n="soundOff">Sound off</span>
+      </button>
+      <p class="sound-credit">
+        <span data-i18n="soundCredit"
+          >Music credit placeholder · royalty-free track to be selected</span
+        >
+        <a
+          href="https://pixabay.com/music/"
+          target="_blank"
+          rel="noreferrer"
+          data-i18n="soundSource"
+          >Pixabay Music ↗</a
+        >
+      </p>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <dialog
+        class="project-modal"
+        id="project-modal"
+        aria-labelledby="modal-title"
+      >
+        <button class="modal-close" aria-label="Close project details">
+          ×
+        </button>
+        <div class="modal-content"></div>
+      </dialog>
+      <div class="intro-loader" id="intro-loader" aria-hidden="true">
+        <div class="loader-top">
+          <span class="mono" data-i18n="loaderTitle">AADITHYAN / PORTFOLIO</span
+          ><span class="loader-count mono">00</span>
+        </div>
+        <div class="loader-progress"><span></span></div>
+        <div class="loader-bottom">
+          <span class="mono" data-i18n="loaderRole">CREATIVE DEVELOPER</span
+          ><span class="mono">2026</span>
+        </div>
+      </div>
+      <section class="start-screen" id="start-screen" aria-label="Welcome">
+        <div class="start-orb" aria-hidden="true"></div>
+        <span class="availability start-availability"
+          ><span class="availability-pulse"></span
+          ><span data-i18n="availability"
+            >Open to freelance and full-time roles</span
+          ></span
+        >
+        <p class="mono start-label" data-i18n="startLabel">
+          A DIGITAL SPACE BY
+        </p>
+        <h2>AADITHYAN</h2>
+        <p data-i18n="startPrompt">
+          Curious minds welcome. Take a look around.
+        </p>
+        <div class="start-actions">
+          <button class="button button-primary" id="start-button" type="button">
+            <span data-i18n="start">Start exploring</span
+            ><span aria-hidden="true">↗</span></button
+          ><button
+            class="button button-quiet"
+            id="start-sound-button"
+            type="button"
+            data-i18n="startSound"
+          >
+            Start with sound ♫
+          </button>
+        </div>
+        <span class="mono start-caption" data-i18n="startCaption"
+          >SOUND IS ALWAYS YOUR CHOICE</span
+        >
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
