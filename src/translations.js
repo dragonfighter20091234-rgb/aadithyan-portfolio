@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 11390)
-Total output lines: 781
-
 export const translations = {
   en: {
     languageLabel: "Choose language",
@@ -282,7 +279,144 @@ export const translations = {
       "Código creativo · Visión de producto · Desarrollo full stack · Diseño de interacción",
     downloadCv: "Descargar CV",
     servicesTitle: "Lo que puedo hacer",
-    servicesAside: "HECHO PARA TUS NECESIDADES"…1390 tokens truncated…{
+    servicesAside: "HECHO PARA TUS NECESIDADES",
+    projectsTitle: "Proyectos seleccionados",
+    projectsAside: "ALGUNAS COSAS CREADAS CON INTENCIÓN",
+    skillsTitle: "Herramientas de trabajo",
+    skillsAside: "TECNOLOGÍAS EDITABLES",
+    contactTitle: "¿Creamos algo?",
+    contactAside: "HAGÁMOSLO REALIDAD",
+    contactIntro:
+      "¿Tienes un proyecto, un puesto que cubrir o una idea que no dejas de pensar? Me encantará conocerla.",
+    nameLabel: "Tu nombre",
+    emailLabel: "Correo electrónico",
+    messageLabel: "Cuéntame un poco sobre tu proyecto",
+    sendMessage: "Enviar mensaje",
+    sayHello: "Salúdame",
+    nameError: "Escribe tu nombre (al menos 2 caracteres).",
+    emailError: "Escribe una dirección de correo válida.",
+    messageError: "Cuéntame un poco más (al menos 10 caracteres).",
+    sending: "Enviando tu mensaje…",
+    success: "Gracias, tu mensaje está en camino.",
+    formError:
+      "No se pudo enviar. Inténtalo de nuevo o escríbeme directamente.",
+    formSetup: "El formulario aún no está conectado. Escríbeme directamente.",
+    soundOff: "Sonido apagado",
+    soundOn: "Sonido activado",
+    soundLoading: "Cargando audio…",
+    soundUnavailable:
+      "El audio aún no está configurado. Añade una pista con licencia en src/audio.js.",
+    soundCredit:
+      "Crédito musical pendiente · falta elegir una pista libre de regalías",
+    soundSource: "Música de Pixabay ↗",
+    loaderTitle: "AADITHYAN / PORTAFOLIO",
+    loaderRole: "DESARROLLADOR CREATIVO",
+    startLabel: "UN ESPACIO DIGITAL DE",
+    startPrompt: "Las mentes curiosas son bienvenidas. Echa un vistazo.",
+    start: "Empezar a explorar",
+    startSound: "Empezar con sonido ♫",
+    startCaption: "EL SONIDO SIEMPRE ES TU ELECCIÓN",
+    backTop: "Volver arriba ↑",
+    copyright: "© 2026 Aadithyan",
+    projectSample: "PROYECTO",
+    viewDetails: "Ver detalles del proyecto",
+    year: "Año",
+    role: "Rol",
+    stack: "Tecnologías",
+    visitProject: "Ver proyecto",
+    viewSource: "Ver código",
+    projectLinksPlaceholder:
+      "Añade los enlaces del proyecto en src/portfolio-content.js",
+    artPlaceholder: "OPEN SOURCE · GITHUB",
+    services: [
+      {
+        title: "Desarrollo de software",
+        description:
+          "Herramientas y sistemas fiables, diseñados para adaptarse a tu forma de trabajar.",
+        items: [
+          "Desarrollo de software a medida",
+          "Aplicaciones de escritorio",
+          "Aplicaciones Android",
+          "Desarrollo e integración de API",
+          "Diseño y gestión de bases de datos",
+          "Automatización de software",
+          "Sistemas de gestión a medida",
+          "Desarrollo backend",
+        ],
+      },
+      {
+        title: "Desarrollo web",
+        description:
+          "Sitios y productos web rápidos y adaptables, creados para personas y objetivos reales.",
+        items: [
+          "Desarrollo web full stack",
+          "Desarrollo frontend",
+          "Desarrollo backend",
+          "Sitios web para empresas",
+          "Portafolios web",
+          "Páginas de destino",
+          "Comercio electrónico",
+          "Aplicaciones SaaS",
+          "Aplicaciones web a medida",
+          "Sitios web 3D interactivos",
+          "Optimización y mantenimiento web",
+        ],
+      },
+      {
+        title: "Desarrollo de IA",
+        description:
+          "Funciones de IA útiles, basadas en tus datos, procesos y usuarios.",
+        items: [
+          "Desarrollo de chatbots con IA",
+          "Asistentes y agentes de IA a medida",
+          "Integración de LLM",
+          "Asistentes y sistemas de conocimiento RAG",
+          "Automatización de flujos con IA",
+          "Integración de API de IA",
+          "Sistemas de inteligencia documental",
+          "Soluciones de IA local",
+          "Asistentes de voz con IA",
+        ],
+      },
+      {
+        title: "Apps, diseño y automatización",
+        description:
+          "Experiencias conectadas que simplifican el trabajo diario en todos tus dispositivos y equipos.",
+        items: [
+          "Aplicaciones iOS",
+          "Aplicaciones multiplataforma",
+          "Aplicaciones de paneles",
+          "Herramientas internas para empresas",
+          "Diseño de interfaces web y de apps",
+          "Prototipos interactivos",
+          "Sistemas de diseño",
+          "Rediseño de sitios web",
+          "Automatización de procesos empresariales",
+          "Integraciones de API",
+          "Bots de Telegram",
+          "Bots de Discord",
+          "Herramientas de productividad a medida",
+        ],
+      },
+    ],
+    projects: [
+      {
+        summary:
+          "Reemplaza esta descripción de muestra con el problema, el enfoque y el resultado de tu primer proyecto destacado.",
+        description:
+          "Este proyecto es contenido de muestra. Añade un caso completo: el objetivo, tu contribución y el resultado.",
+        role: "Desarrollador · muestra",
+        stack: "Reemplazar con tecnologías del proyecto",
+      },
+      {
+        summary:
+          "Añade un resumen que explique el propósito, el oficio y el resultado del proyecto.",
+        description:
+          "Este proyecto es contenido de muestra. Explica para quién era, qué aportaste y qué resultado obtuvo.",
+        role: "Diseñador y desarrollador · muestra",
+        stack: "Reemplazar con tecnologías del proyecto",
+      },
+      {
         summary:
           "Presenta un producto, experimento o colaboración de la que te sientas orgulloso.",
         description:
@@ -644,4 +778,3 @@ export const translations = {
 
 // Project names and case-study copy are maintained with the project records.
 for (const copy of Object.values(translations)) delete copy.projects;
-
