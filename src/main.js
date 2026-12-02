@@ -226,7 +226,7 @@ function renderProjects() {
       const project = localizedProject(index);
       return `<article class="project-card">
       <button class="project-art ${base.art}" type="button" data-project-open="${index}" aria-label="${copy.viewDetails}: ${base.title}"><span class="art-shape" aria-hidden="true"></span><span class="art-label">${copy.artPlaceholder}</span></button>
-      <div class="project-info"><span class="project-count mono">0${index + 1} / 03 · ${copy.projectSample}</span><h3 class="project-title">${base.title}</h3>
+      <div class="project-info"><span class="project-count mono">0${index + 1} / 0${projects.length} · ${copy.projectSample}</span><h3 class="project-title">${base.title}</h3>
       <p class="project-summary">${project.summary}</p><dl class="project-meta"><div><dt>${copy.year}</dt><dd>${project.year}</dd></div><div><dt>${copy.role}</dt><dd>${project.role}</dd></div><div><dt>${copy.stack}</dt><dd>${project.stack}</dd></div></dl>
       <button class="project-open" type="button" data-project-open="${index}">${copy.viewDetails} <span aria-hidden="true">↗</span></button></div></article>`;
     })
@@ -256,7 +256,7 @@ function openProject(index, trigger) {
   projectModal.querySelector(".modal-content").innerHTML =
     `<span class="mono section-number">${copy.projectSample} / 0${index + 1}</span><h2 id="modal-title">${projects[index].title}</h2><p>${project.description}</p>
     <div class="modal-meta"><div><strong>${copy.year.toUpperCase()}</strong>${project.year}</div><div><strong>${copy.role.toUpperCase()}</strong>${project.role}</div><div><strong>${copy.stack.toUpperCase()}</strong>${project.stack}</div></div>
-    <div class="modal-links">${liveLink}${sourceLink || `<span class="placeholder-note">${copy.projectLinksPlaceholder}</span>`}</div>`;
+    <div class="modal-links">${liveLink}${sourceLink}</div>`;
   [
     document.querySelector(".topbar"),
     document.querySelector("main"),
@@ -673,4 +673,5 @@ document.addEventListener("keydown", (event) => {
   menuButton.setAttribute("aria-label", translations[currentLanguage].menuOpen);
   menuButton.focus();
 });
+
 
