@@ -254,6 +254,17 @@ export const projects = [
     description: "MiniDB implements a documented SQL subset with typed tables, constraints, filtered queries, equality and range indexes, EXPLAIN output, and explicit BEGIN/COMMIT/ROLLBACK transactions. It is a single-process educational engine with a Python API and CLI.",
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/minidb",
   },
+  {
+    title: "ExpenseFlow",
+    summary: "A thoughtful personal finance dashboard for clearer spending, category budgets, and month-to-month habits.",
+    art: "art-aurora",
+    artLabel: "OPEN SOURCE · GITHUB",
+    year: "2026",
+    role: "Product design & development",
+    stack: "Next.js · TypeScript · Prisma · PostgreSQL",
+    description: "ExpenseFlow tracks income and expenses, shows cumulative cash flow and category spending, monitors monthly budget progress, and exports searchable transactions to CSV. The demo persists in the browser, with an optional PostgreSQL API for a private single-user setup.",
+    sourceUrl: "https://github.com/dragonfighter20091234-rgb/expenseflow",
+  },
 ];
 
 export const technologies = [
@@ -279,5 +290,4 @@ export const technologies = [
   "WebGL",
 
 ];
-
 
