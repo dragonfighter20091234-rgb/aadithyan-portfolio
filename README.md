@@ -32,7 +32,7 @@ The `netlify.toml` file sets the production build command to `npm run build` and
 - **CV:** replace `public/assets/aadithyan-cv-placeholder.txt` with the approved PDF and update the `Download CV` link in `index.html`.
 - **Contact details:** replace `hello@example.com`, `yourusername` in the GitHub and LinkedIn URLs, and any availability or location copy in `index.html` and `src/translations.js`.
 - **Education and skills:** update the placeholder text in the About section in `index.html` and its five-language entries in `src/translations.js`.
-- **Projects:** replace the three sample entries in `src/portfolio-content.js` with real titles, summaries, descriptions, years, roles, stacks, image treatments, and links. Translated project copy lives in the `projects` arrays in `src/translations.js`.
+- **Projects:** four completed software projects are featured in `src/portfolio-content.js`, with source links to their public repositories. Add later projects there as they are completed.
 - **Contact form:** create a Formspree form, then replace `https://formspree.io/f/REPLACE_ME` in `index.html` with its endpoint. Until configured, the form validates locally and explains that it is not connected.
 - **Sound:** add a licensed, compressed MP3 at `public/assets/replace-with-licensed-track.mp3` and update the credit and source link in `index.html`. The track path is in `src/audio.js`. Sound stays off unless requested; it loads only after a visitor chooses sound. The current Pixabay link is a source placeholder, not a selected track attribution.
 - **Toolkit:** replace the sample technology names in `src/portfolio-content.js`.
@@ -50,4 +50,5 @@ The `netlify.toml` file sets the production build command to `npm run build` and
 ## Accessibility and performance notes
 
 The page supports keyboard operation, visible focus states, a contained project dialog, live form feedback, and `prefers-reduced-motion`. Reduced-motion mode skips the intro and WebGL scene, shows the About copy without a scrub reveal, and leaves the marquee still. Three.js and Howler are split into lazy chunks; the scene pauses when hidden or outside the viewport and caps pixel ratio at 1.5 on smaller screens.
+
 
