@@ -164,6 +164,8 @@ export const projects = [
 
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/taskflow",
 
+    liveUrl: "https://taskflow-zmux.netlify.app/",
+
   },
 
   {
@@ -186,6 +188,8 @@ export const projects = [
 
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/repomind",
 
+    liveUrl: "https://6b10efc91402a7173e3c2daf--repomind-xpna.netlify.app/",
+
   },
 
   {
@@ -207,6 +211,8 @@ export const projects = [
     description: "Apiary provides a focused request builder for GET, POST, PUT, PATCH, and DELETE calls against a bundled demo service. It supports response inspection, local history, and validated collection import and export. Requests are limited to the local demo API.",
 
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/api-playground",
+
+    liveUrl: "https://api-playground-s7ym.netlify.app/",
 
   },
 
