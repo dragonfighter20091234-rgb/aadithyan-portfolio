@@ -287,6 +287,17 @@ export const projects = [
     description: "Markdown Studio pairs a syntax-aware editor with a sanitized live preview. It keeps drafts in the browser, supports multiple documents, and exports Markdown or standalone HTML.",
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/markdown-studio",
   },
+  {
+    title: "SupportBot",
+    summary: "A customer-support workspace with grounded answers, a searchable help center, and an actionable team inbox.",
+    art: "art-aurora",
+    artLabel: "OPEN SOURCE · GITHUB",
+    year: "2026",
+    role: "Product design & development",
+    stack: "Python · FastAPI · Next.js · PostgreSQL · OpenAI API",
+    description: "SupportBot retrieves policy passages for grounded answers, shows the sources it used, tracks conversation history and feedback, and provides a dashboard for support teams. It runs without an AI key in grounded demo mode and supports optional PostgreSQL persistence.",
+    sourceUrl: "https://github.com/dragonfighter20091234-rgb/supportbot",
+  },
 ];
 
 export const technologies = [
