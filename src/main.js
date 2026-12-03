@@ -246,7 +246,7 @@ function openProject(index, trigger) {
   if (!project) return;
   modalTrigger = trigger;
   const liveLink =
-    project.liveUrl === "#"
+    !project.liveUrl || project.liveUrl === "#"
       ? ""
       : `<a href="${project.liveUrl}" target="_blank" rel="noreferrer">${copy.visitProject} ↗</a>`;
   const sourceLink =
