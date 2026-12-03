@@ -276,6 +276,17 @@ export const projects = [
     description: "SearchEngine indexes a curated document set, ranks keyword matches with BM25, and explains results with snippets and matched-term highlights. It includes prefix suggestions, category and year filters, and recent search history.",
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/searchengine",
   },
+  {
+    title: "Markdown Studio",
+    summary: "A calm Markdown workspace with live preview, document management, and portable exports.",
+    art: "art-orbit",
+    artLabel: "OPEN SOURCE · GITHUB",
+    year: "2026",
+    role: "Product design & development",
+    stack: "React · TypeScript · CodeMirror · Tailwind CSS",
+    description: "Markdown Studio pairs a syntax-aware editor with a sanitized live preview. It keeps drafts in the browser, supports multiple documents, and exports Markdown or standalone HTML.",
+    sourceUrl: "https://github.com/dragonfighter20091234-rgb/markdown-studio",
+  },
 ];
 
 export const technologies = [
