@@ -265,6 +265,17 @@ export const projects = [
     description: "ExpenseFlow tracks income and expenses, shows cumulative cash flow and category spending, monitors monthly budget progress, and exports searchable transactions to CSV. The demo persists in the browser, with an optional PostgreSQL API for a private single-user setup.",
     sourceUrl: "https://github.com/dragonfighter20091234-rgb/expenseflow",
   },
+  {
+    title: "SearchEngine",
+    summary: "A compact information-retrieval lab for indexing a reading library and exploring relevance-ranked search.",
+    art: "art-grid",
+    artLabel: "OPEN SOURCE · GITHUB",
+    year: "2026",
+    role: "Search systems & product development",
+    stack: "Python · FastAPI · SQLite · React · TypeScript",
+    description: "SearchEngine indexes a curated document set, ranks keyword matches with BM25, and explains results with snippets and matched-term highlights. It includes prefix suggestions, category and year filters, and recent search history.",
+    sourceUrl: "https://github.com/dragonfighter20091234-rgb/searchengine",
+  },
 ];
 
 export const technologies = [
@@ -290,4 +301,5 @@ export const technologies = [
   "WebGL",
 
 ];
+
 
